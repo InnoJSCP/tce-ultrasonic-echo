@@ -1,0 +1,37 @@
+{
+ "fs": 625000.0,
+ "onset_skip": 100,
+ "onset_len": 900,
+ "onset_thr": 0.02,
+ "direct": [
+  0.02,
+  0.22
+ ],
+ "echo": [
+  0.55,
+  1.5
+ ],
+ "trig": [
+  600,
+  1100
+ ],
+ "carrier_tol": 8000.0,
+ "nfft": 32768,
+ "blocks": 48,
+ "svm_C": 10.0,
+ "delay_us": [
+  3.2
+ ],
+ "fractional": [
+  0.5
+ ],
+ "gains": [
+  0.5,
+  0.7,
+  1.4,
+  2.0
+ ],
+ "boot": 20000,
+ "seed": 1,
+ "differential_start_ms": 0.4
+}
