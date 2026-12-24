@@ -1,0 +1,5 @@
+file,material,carrier_hz,group,session,gain
+traces/alu_spA_s1_001.npy,aluminium,40000,specimenA,s1,1.0
+traces/alu_spB_s2_001.npy,aluminium,40000,specimenB,s2,1.0
+traces/pvc_spA_s1_001.npy,PVC,40000,specimenA,s1,1.0
+traces/pvc_spB_s2_001.npy,PVC,40000,specimenB,s2,1.0

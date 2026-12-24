@@ -1,0 +1,15 @@
+feat none 0 4
+feat rigid 1.6e-06 8
+feat rigid 3.2e-06 12
+feat rigid 6.4e-06 16
+feat rigid 1.28e-05 20
+feat diff 1.6e-06 24
+feat diff 3.2e-06 28
+feat diff 6.4e-06 32
+feat diff 1.28e-05 37
+TCE+SVM (proposed) A 72.7 B 41.5 37
+TAE+SVM A 49.1 B 28.3 38
+Raw SVM (trigger window) A 91.7 B 75.6 39
+Raw SVM (ToF-aligned) A 96.3 B 58.2 41
+Raw RF (trigger window) A 92.1 B 63.0 50
+Raw hybrid CNN+MLP A 76.1 B 45.9 99
